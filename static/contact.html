@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | L & J Integrated Security</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <div id="menu-overlay"></div>
+    <header id="top-header">
+        <div class="container header-content">
+            <div class="logo-area">
+                <a href="index.html" style="text-decoration: none; color: inherit;">
+                    <h1>L & J Integrated Security</h1>
+                    <p class="tagline">Professional. Reliable. Local.</p>
+                </a>
+            </div>
+            <nav id="main-nav">
+                <button class="menu-toggle" aria-expanded="false" aria-controls="nav-list">
+                    &#9776; Menu
+                </button>
+                <ul id="nav-list" data-visible="false">
+                    <li class="nav-list-item"><a href="index.html">Home</a></li>
+                    <li class="nav-list-item"><a href="about.html">About Us</a></li> 
+                    <li class="nav-list-item"><a href="services.html">Services</a></li>
+                    <li class="nav-list-item"><a href="coverage.html">Coverage</a></li>
+                    <li class="nav-list-item"><a href="careers.html">Careers</a></li>
+                    <li class="nav-list-item"><a href="faq.html">FAQ</a></li>
+                    <li class="nav-list-item"><a href="contact.html">Contact Us</a></li> 
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="contact" class="content-section contact-section">
+            <div class="container">
+                <h2 class="section-title">Contact Us </h2>
+                <div class="contact-form-area">
+                    <h3>Need a Quote or Have a Question? </h3>
+                    <form action="#" method="POST" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name </label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="business">Business / Organisation </label>
+                            <input type="text" id="business" name="business">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email </label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone </label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="service-type">Service Type (Dropdown) </label>
+                            <select id="service-type" name="service-type">
+                                <option value="" disabled selected>Select a Service</option>
+                                <option value="patrols">Patrols </option>
+                                <option value="alarm-response">Alarm Response </option>
+                                <option value="static-guard">Static Guard </option>
+                                <option value="cash-in-transit">Cash in Transit </option>
+                                <option value="other">Other </option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message </label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Enquiry</button>
+                    </form>
+                </div>
+
+                <div class="contact-details">
+                    <div class="details-card">
+                        <h4>L & J Integrated Security </h4>
+                        <p>📍 **Address:** 35 Brisbane Street, Leeton NSW 2705 </p>
+                        <p>📞 **Phone:** <a href="tel:0478098538">0478 098 538</a> </p>
+                        <p>✉️ **Email:** <a href="mailto:ljservices@outlook.com.au">ljservices@outlook.com.au</a> </p>
+                    </div>
+                    <div class="operating-hours">
+                        <h4>Operating Hours: </h4>
+                        <p>Available **24/7** for contracted patrols and alarm response </p>
+                        <p>Office enquiries: **Mon–Fri 9:00 AM – 4:00 PM** </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <p>&copy; 2025 L & J Integrated Security | ABN 42 534 291 210 </p>
+            <p>NSW Master Licence 000102457 | Based in Leeton, NSW </p>
+            <p class="license-note">All staff individually licensed by the NSW Police Force – Security Licensing & Enforcement Directorate (SLED). </p>
+            <div class="footer-links"> <a href="coverage.html#compliance">Compliance & Safety</a> </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

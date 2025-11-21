@@ -1,0 +1,14 @@
+[
+  {
+    "id": 2,
+    "title": "Custom Node.js API Development",
+    "description": "Build scalable and reliable backends using Node.js and Express.",
+    "price": 1499
+  },
+  {
+    "id": 3,
+    "title": "Data Management Consultancy",
+    "description": "Expert advice on JSON file structure and persistence strategies.",
+    "price": 499
+  }
+]

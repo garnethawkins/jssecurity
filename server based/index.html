@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic JSON Content Editor</title>
+    <!-- <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self';
+        style-src 'self';
+        connect-src 'self' http://localhost:3000;
+        img-src 'self' data:;
+    "> -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="app" class="app-container">
+        <!-- Navigation/Mode Switch -->
+        <header class="app-header">
+            <h1>
+                Dynamic Content Manager
+            </h1>
+            <a href="admin.html" class="btn btn-primary">
+                Admin Dashboard
+            </a>
+        </header>
+
+        <!-- Public Facing Website View (Default) -->
+        <section id="public-view" class="page-section">
+            <h2 class="section-title">Latest Products & Services</h2>
+            <div id="content-display" class="content-grid">
+                <!-- Dynamic content cards will be injected here -->
+            </div>
+            <p id="empty-public-message" class="empty-message hidden">No content items found. Please add some via the Admin Dashboard.</p>
+        </section>
+
+    </div>
+
+    <script src="app.js" defer></script>
+</body>
+
+</html>
